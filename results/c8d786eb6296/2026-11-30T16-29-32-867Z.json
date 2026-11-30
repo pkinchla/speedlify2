@@ -1,0 +1,196 @@
+{
+  "url": "https://paulkinchla.com/projects",
+  "name": "paulkinchla.com",
+  "group": "paulkinchladotcom",
+  "groupName": "paulkinchla.com",
+  "timestamp": 1796056172867,
+  "date": "2026-11-30T16:29:32.867Z",
+  "runId": "2026-11-30T16-29-31-831Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 22688,
+  "error": null,
+  "variance": {
+    "min": 97,
+    "max": 97,
+    "spread": 0,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://paulkinchla.com/projects",
+    "finalUrl": "https://paulkinchla.com/projects/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 97,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1381,
+      "lcp": 2475,
+      "si": 1381,
+      "tbt": 0,
+      "tti": 2475,
+      "cls": 0.001,
+      "ttfb": 475,
+      "maxPotentialFid": 36,
+      "serverResponseTime": 26,
+      "networkRtt": 0,
+      "networkServerLatency": 25.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 80.3,
+      "resourceLoadDelay": 8.7,
+      "resourceLoadDuration": 32.4,
+      "elementRenderDelay": 48
+    },
+    "weight": {
+      "total": 238981,
+      "requests": 11,
+      "mainDocument": 24938,
+      "byType": {
+        "total": {
+          "bytes": 238981,
+          "requests": 10
+        },
+        "font": {
+          "bytes": 163493,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 35619,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 24938,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 13348,
+          "requests": 2
+        },
+        "other": {
+          "bytes": 1583,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 2,
+      "stylesheets": 0,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 247.4,
+      "byGroup": {
+        "other": 109.7,
+        "styleLayout": 70.5,
+        "scriptEvaluation": 33.9,
+        "parseHTML": 22.9,
+        "paintCompositeRender": 8.2,
+        "scriptParseCompile": 2.2
+      },
+      "bootupMs": 18.5,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 355,
+      "depth": 13,
+      "maxChildren": 14
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 25,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 775.1,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 49
+    },
+    "environment": {
+      "lighthouseVersion": "13.4.1",
+      "benchmarkIndex": 2964.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-30T16:29:42.000Z",
+      "runtimeMs": 6141.9
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "wordpress",
+      "name": "WordPress",
+      "icon": "Wordpress",
+      "version": "7.1.3",
+      "source": "meta",
+      "raw": "WordPress 7.1.3"
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a62b3bcc2c2c29ab-LAX",
+      "server": "cloudflare"
+    },
+    "violations": 0,
+    "passes": 316,
+    "incomplete": 0,
+    "violationRules": 0,
+    "version": "4.13.0",
+    "top": [],
+    "error": null
+  },
+  "consecutiveFailures": 0
+}
