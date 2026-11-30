@@ -1,0 +1,193 @@
+{
+  "url": "https://sevenpx.design/",
+  "name": "sevenpx.design",
+  "group": "sevenpx",
+  "groupName": "sevenpx.design",
+  "timestamp": 1796056199125,
+  "date": "2026-11-30T16:29:59.125Z",
+  "runId": "2026-11-30T16-29-29-908Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 20567,
+  "error": null,
+  "variance": {
+    "min": 85,
+    "max": 88,
+    "spread": 3,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://sevenpx.design/",
+    "finalUrl": "https://sevenpx.design/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 87,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 67
+    },
+    "timings": {
+      "fcp": 1986,
+      "lcp": 3852,
+      "si": 1986,
+      "tbt": 0,
+      "tti": 3852,
+      "cls": 0,
+      "ttfb": 501,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 79,
+      "networkRtt": 0,
+      "networkServerLatency": 50.9
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 80.2,
+      "elementRenderDelay": 120.5
+    },
+    "weight": {
+      "total": 474773,
+      "requests": 12,
+      "mainDocument": 37157,
+      "byType": {
+        "total": {
+          "bytes": 457751,
+          "requests": 11
+        },
+        "font": {
+          "bytes": 349940,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 67453,
+          "requests": 7
+        },
+        "document": {
+          "bytes": 37157,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 2744,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 457,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 10351,
+          "requests": 1
+        }
+      },
+      "scripts": 7,
+      "stylesheets": 1,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 10351,
+      "mainThreadMs": 4.9,
+      "top": [
+        {
+          "entity": "Cloudflare",
+          "bytes": 10351,
+          "mainThreadMs": 4.9
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 216.5,
+      "byGroup": {
+        "other": 121.6,
+        "scriptEvaluation": 53,
+        "styleLayout": 26.7,
+        "parseHTML": 7,
+        "paintCompositeRender": 5.2,
+        "scriptParseCompile": 2.9
+      },
+      "bootupMs": 21.4,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 179,
+      "depth": 7,
+      "maxChildren": 149
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10475,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 201,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 4140.400000000001,
+      "poorlyCachedCount": 1
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 12,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": 1,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 21
+    },
+    "environment": {
+      "lighthouseVersion": "13.4.1",
+      "benchmarkIndex": 3905,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-11-30T16:30:07.118Z",
+      "runtimeMs": 6043.7
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a62b3c644bfbc74d-BOS",
+      "server": "cloudflare"
+    },
+    "violations": 0,
+    "passes": 66,
+    "incomplete": 0,
+    "violationRules": 0,
+    "version": "4.13.0",
+    "top": [],
+    "error": null
+  },
+  "consecutiveFailures": 0
+}
