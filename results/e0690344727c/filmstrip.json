@@ -1,40 +1,40 @@
 {
-  "timestamp": 1797506698998,
-  "height": 498,
+  "timestamp": 1797675978507,
+  "height": 500,
   "width": 250,
   "frames": [
     {
       "timing": 375,
-      "file": "36abc2cd2c8f.jpg"
+      "file": "f4fbef1d56d4.jpg"
     },
     {
       "timing": 750,
-      "file": "fbaecb87de39.jpg"
+      "file": "ee9486ce121d.jpg"
     },
     {
       "timing": 1125,
-      "file": "eb24a774459b.jpg"
+      "file": "ee9486ce121d.jpg"
     },
     {
       "timing": 1500,
-      "file": "47709a7a466f.jpg"
+      "file": "ee9486ce121d.jpg"
     },
     {
       "timing": 1875,
-      "file": "47709a7a466f.jpg"
+      "file": "ee9486ce121d.jpg"
     },
     {
       "timing": 2250,
-      "file": "47709a7a466f.jpg"
+      "file": "ee9486ce121d.jpg"
     },
     {
       "timing": 2625,
-      "file": "47709a7a466f.jpg"
+      "file": "ee9486ce121d.jpg"
     },
     {
       "timing": 3000,
-      "file": "47709a7a466f.jpg"
+      "file": "ee9486ce121d.jpg"
     }
   ],
-  "final": "47709a7a466f.jpg"
+  "final": "ee9486ce121d.jpg"
 }
