@@ -1,0 +1,197 @@
+{
+  "url": "https://paulkinchla.com/blog/2020/10/28/javascript-still-a-ghost",
+  "name": "paulkinchla.com",
+  "group": "paulkinchladotcom",
+  "groupName": "paulkinchla.com",
+  "timestamp": 1798721458207,
+  "date": "2026-12-31T12:50:58.207Z",
+  "runId": "2026-12-31T12-50-52-656Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 25775,
+  "error": null,
+  "variance": {
+    "min": 88,
+    "max": 100,
+    "spread": 12,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://paulkinchla.com/blog/2020/10/28/javascript-still-a-ghost",
+    "finalUrl": "https://paulkinchla.com/blog/2020/10/28/javascript-still-a-ghost/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1214,
+      "lcp": 1664,
+      "si": 1214,
+      "tbt": 0,
+      "tti": 1664,
+      "cls": 0,
+      "ttfb": 464,
+      "maxPotentialFid": 28,
+      "serverResponseTime": 23,
+      "networkRtt": 0,
+      "networkServerLatency": 14.3
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 41.4,
+      "resourceLoadDelay": 9.2,
+      "resourceLoadDuration": 16,
+      "elementRenderDelay": 40.9
+    },
+    "weight": {
+      "total": 311462,
+      "requests": 14,
+      "mainDocument": 31496,
+      "byType": {
+        "total": {
+          "bytes": 311462,
+          "requests": 13
+        },
+        "font": {
+          "bytes": 245248,
+          "requests": 5
+        },
+        "document": {
+          "bytes": 31496,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 23455,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 7206,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 4057,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 3,
+      "stylesheets": 0,
+      "fonts": 5
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 424.6,
+      "byGroup": {
+        "styleLayout": 152.9,
+        "other": 138.3,
+        "scriptEvaluation": 72.2,
+        "paintCompositeRender": 27.9,
+        "parseHTML": 24.7,
+        "garbageCollection": 6.2,
+        "scriptParseCompile": 2.4
+      },
+      "bootupMs": 28.4,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 940,
+      "depth": 13,
+      "maxChildren": 124
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 0,
+      "renderBlockingCount": 0,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 26,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 764.3,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 52
+    },
+    "environment": {
+      "lighthouseVersion": "13.4.1",
+      "benchmarkIndex": 4334.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-31T12:51:16.224Z",
+      "runtimeMs": 6309.3
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "wordpress",
+      "name": "WordPress",
+      "icon": "Wordpress",
+      "version": "7.2",
+      "source": "meta",
+      "raw": "WordPress 7.2"
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a7296a4f4b62a1f5-MSP",
+      "server": "cloudflare"
+    },
+    "violations": 0,
+    "passes": 1155,
+    "incomplete": 1,
+    "violationRules": 0,
+    "version": "4.13.0",
+    "top": [],
+    "error": null
+  },
+  "consecutiveFailures": 0
+}
